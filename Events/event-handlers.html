@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <p id="para-1">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro dolor in blanditiis recusandae inventore laboriosam tempora nostrum ex id corporis ullam, voluptatibus aperiam labore cupiditate? Nulla dolores perferendis iusto voluptate.
+        </p>
+        
+        <button onclick="handleClick();">Click Me</button>
+
+        <script>
+            window.onload = function() {
+                alert( "the page has loaded" );
+            }
+
+            function handleClick() {
+                alert( 'I was clicked' )
+            }
+
+            document.getElementById("para-1").addEventListener( 'mouseover', function() {
+                console.log( 'mouse is over para');
+            });
+        </script>
+    </body>
+</html>

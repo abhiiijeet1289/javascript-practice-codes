@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Enter Your favourite color<input type="text" id="favouriteColor" />
+</body>
+
+<script>
+    document.querySelector( '#favouriteColor' ).addEventListener( 'input', function(){
+        //you can store only strings in localstorage
+        localStorage.setItem('favouriteColor', this.value);
+        document.body.style.backgroundColor = this.value;
+
+    });
+</script>
+</html>

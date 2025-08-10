@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Closure with Params</title>
+</head>
+<body>
+  <h2>Greeting Generator</h2>
+  <p id="greetText"></p>
+  <button onclick="greetMorning()">Morning</button>
+  <button onclick="greetEvening()">Evening</button>
+
+  <script>
+    function greeter(greeting) {
+      return function(name) {
+        return greeting + ", " + name + "!";
+      };
+    }
+
+    const morningGreet = greeter("Good Morning");
+    const eveningGreet = greeter("Good Evening");
+
+    function greetMorning() {
+      document.getElementById("greetText").innerText = morningGreet("Abhijeet");
+    }
+
+    function greetEvening() {
+      document.getElementById("greetText").innerText = eveningGreet("Abhijeet");
+    }
+  </script>
+</body>
+</html>

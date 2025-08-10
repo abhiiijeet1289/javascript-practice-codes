@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>for...of Loop Demo</title>
+</head>
+<body>
+
+  <h2>For...of Loop Examples</h2>
+
+  <h3>Fruits:</h3>
+  <ul id="fruitList"></ul>
+
+  <h3>Characters in String:</h3>
+  <ul id="charList"></ul>
+
+  <h3>Loop Through DOM Elements:</h3>
+  <ul class="colors">
+    <li>Red</li>
+    <li>Green</li>
+    <li>Blue</li>
+  </ul>
+
+  <script>
+    // 1. for...of with Array
+    const fruits = ["Apple", "Banana", "Mango"];
+    const fruitList = document.getElementById("fruitList");
+
+    for (let fruit of fruits) {
+      const li = document.createElement("li");
+      li.textContent = fruit;
+      fruitList.appendChild(li);
+    }
+
+    // 2. for...of with String
+    const word = "HELLO";
+    const charList = document.getElementById("charList");
+
+    for (let char of word) {
+      const li = document.createElement("li");
+      li.textContent = char;
+      charList.appendChild(li);
+    }
+
+    // 3. for...of with DOM elements (NodeList)
+    const colorItems = document.querySelectorAll(".colors li");
+
+    for (let item of colorItems) {
+      item.style.color = "blue"; // Change text color using for...of
+      item.style.fontWeight = "bold";
+    }
+  </script>
+
+</body>
+</html>

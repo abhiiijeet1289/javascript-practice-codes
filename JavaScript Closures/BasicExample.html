@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Easy Closure Example</title>
+</head>
+<body>
+  <h2>Simple Closure Example</h2>
+  <p id="output"></p>
+
+  <script>
+    function greetUser(name) {
+      return function() {
+        return "Hello, " + name + "!";
+      };
+    }
+
+    const sayHello = greetUser("Abhijeet");  // Closure created
+
+    document.getElementById("output").innerText = sayHello(); // Call the closure
+  </script>
+</body>
+</html>

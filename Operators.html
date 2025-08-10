@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Operators Example</title>
+</head>
+    <body>
+    <h1>JavaScript Operators Demo</h1>
+    <hr>
+
+        <script>
+            // 1. Arithmetic Operators
+            let a = 10;
+            let b = 3;
+
+            document.write("<h3>Arithmetic Operators</h3>");
+            document.write("a + b = " + (a + b) + "<br>");
+            document.write("a - b = " + (a - b) + "<br>");
+            document.write("a * b = " + (a * b) + "<br>");
+            document.write("a / b = " + (a / b) + "<br>");
+            document.write("a % b = " + (a % b) + "<br>");
+
+            // 2. Assignment Operators
+            let x = 5;
+            x += 3;  // x = x + 3
+
+            document.write("<h3>Assignment Operators</h3>");
+            document.write("x += 3 gives x = " + x + "<br>");
+
+            // 3. Comparison Operators
+            let c = 5;
+            let d = "5";
+
+            document.write("<h3>Comparison Operators</h3>");
+            document.write("c == d: " + (c == d) + "<br>");    // true
+            document.write("c === d: " + (c === d) + "<br>");  // false
+            document.write("c != d: " + (c != d) + "<br>");    // false
+            document.write("c !== d: " + (c !== d) + "<br>");  // true
+
+            // 4. Logical Operators
+            let isAdult = true;
+            let hasID = false;
+
+            document.write("<h3>Logical Operators</h3>");
+            document.write("isAdult && hasID: " + (isAdult && hasID) + "<br>");
+            document.write("isAdult || hasID: " + (isAdult || hasID) + "<br>");
+            document.write("!isAdult: " + (!isAdult) + "<br>");
+
+            // 5. String Concatenation
+            let firstName = "Abhijeet";
+            let lastName = "Suryawanshi";
+
+            document.write("<h3>String Concatenation</h3>");
+            document.write("Full Name: " + firstName + " " + lastName + "<br>");
+
+            // 6. Ternary Operator
+            let age = 20;
+            let status = (age >= 18) ? "Adult" : "Minor";
+
+            document.write("<h3>Ternary Operator</h3>");
+            document.write("Age Status: " + status + "<br>");
+
+            // 7. typeof Operator
+            document.write("<h3>typeof Operator</h3>");
+            document.write("typeof age: " + typeof age + "<br>");
+            document.write("typeof name: " + typeof firstName + "<br>");
+
+            // 8. Console Logs
+            console.log("== JavaScript Operators in Action ==");
+            console.log("Addition:", a + b);
+            console.log("Comparison (==):", c == d);
+            console.log("Logical OR:", isAdult || hasID);
+            console.log("Ternary Result:", status);
+            console.log("Type of 'firstName':", typeof firstName);
+        </script>
+    </body>
+</html>

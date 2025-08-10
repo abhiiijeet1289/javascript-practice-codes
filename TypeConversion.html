@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Type Casting using let in JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+    h2 {
+      color: #af2e2e;
+    }
+    code {
+      background-color: #201a1a;
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+    hr {
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Type Casting using <code>let</code> in JavaScript</h2>
+  <hr>
+
+  <script>
+    //  Explicit Type Casting using let
+    let numStr = "100";
+    let boolStr = "true";
+    let floatStr = "45.67";
+    let emptyStr = "";
+
+    // Converting strings to other types
+    let num = Number(numStr);           // "100" → 100
+    let bool = Boolean(boolStr);        // "true" → true
+    let float = parseFloat(floatStr);   // "45.67" → 45.67
+    let emptyBool = Boolean(emptyStr);  // "" → false
+
+    // Display results on the web page
+    document.write("<h3>Explicit Type Casting with let</h3>");
+    document.write("String → Number: " + numStr + " → " + num + "<br>");
+    document.write("String → Boolean: " + boolStr + " → " + bool + "<br>");
+    document.write("String → Float: " + floatStr + " → " + float + "<br>");
+    document.write("Empty String → Boolean: '" + emptyStr + "' → " + emptyBool + "<br>");
+
+    // Implicit Type Casting using let
+    let result1 = "5" * 2;  // "5" implicitly becomes number
+    let result2 = "5" + 2;  // 2 becomes string → concatenation
+
+    // Display implicit conversions
+    document.write("<h3>Implicit Type Casting with let</h3>");
+    document.write("'5' * 2 = " + result1 + "<br>");
+    document.write("'5' + 2 = " + result2 + "<br>");
+
+    // Console Output (for debugging)
+    console.log("===== Type Casting using let =====");
+    console.log("Explicit: Number('100') →", num);
+    console.log("Explicit: Boolean('true') →", bool);
+    console.log("Explicit: parseFloat('45.67') →", float);
+    console.log("Explicit: Boolean('') →", emptyBool);
+    console.log("Implicit: '5' * 2 →", result1);
+    console.log("Implicit: '5' + 2 →", result2);
+  </script>
+
+</body>
+</html>

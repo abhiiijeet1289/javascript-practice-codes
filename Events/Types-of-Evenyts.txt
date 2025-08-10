@@ -1,0 +1,7 @@
+Types of Events:-
+
+1). Load - (windows, images, scripts...)
+2). Click - (buttons, div, p)
+3). keyup - (input) (focus, blur)
+4). mouseover - (any element)
+5). Submit - (form)

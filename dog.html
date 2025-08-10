@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Example</title>
+</head>
+<body>
+
+  <h2>Class Example - Animal</h2>
+  <button onclick="makeSound()">Make Animal Sound</button>
+
+  <script>
+    // ES6 Class Declaration
+    class Animal {
+      speak() {
+        console.log("The animal makes a sound");
+        alert("The animal makes a sound");
+      }
+    }
+
+    // Create object
+    const dog = new Animal();
+
+    // Function to trigger method
+    function makeSound() {
+      dog.speak();
+    }
+  </script>
+
+</body>
+</html>

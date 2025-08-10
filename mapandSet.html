@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Map and Set in ES6</title>
+</head>
+<body>
+  <h2>JavaScript ES6 - Map and Set Example</h2>
+
+  <script>
+    // ----------- Map Example -----------
+    document.write("<h3>Map Example</h3>");
+    console.log("------ Map Example ------");
+
+    const map = new Map();
+    map.set("name", "Abhijeet");
+    map.set("role", "Developer");
+    map.set("level", 1);
+
+    document.write("<ul>");
+    map.forEach((value, key) => {
+      document.write(`<li>${key}: ${value}</li>`);
+      console.log(`${key}: ${value}`);
+    });
+    document.write("</ul>");
+
+    // ----------- Set Example -----------
+    document.write("<h3>Set Example</h3>");
+    console.log("------ Set Example ------");
+
+    const set = new Set([1, 2, 2, 3, 4]);  // duplicates removed
+    set.add(5);
+    set.delete(3); // remove 3
+
+    document.write("<ul>");
+    for (let val of set) {
+      document.write(`<li>${val}</li>`);
+      console.log(val);
+    }
+    document.write("</ul>");
+  </script>
+</body>
+</html>

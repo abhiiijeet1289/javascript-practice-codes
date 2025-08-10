@@ -1,0 +1,34 @@
+var days = [
+    'Monday',
+    'Tuesday',
+    'Wednesday',
+    'Thrusday',
+    'Friday'
+];
+
+days[2] = 'Wed';
+
+console.log( days[2]);
+
+days[5] = 'Saturday';
+console.log( days );
+
+console.log( days.length);
+
+var dummyArray = [
+    1,
+    'Dolly',
+    true,
+    null
+];
+console.log( dummyArray);
+
+var matrix = [
+    [ 1, 2, 3, 4, 5],
+    [6,7,8,9,10],
+    [11,12,13,14,15,16,17,18,19]
+];
+
+console.log( matrix[1][3]);
+//console.log(matrix);
+console.log(matrix[2][1]);

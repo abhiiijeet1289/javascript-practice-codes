@@ -1,0 +1,17 @@
+<!-- Client-side scripting is code written in JavaScript (or similar) that runs on the user's browser (client machine), not on the server. -->
+
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Client-Side Scripting Example</h3>
+  <button onclick="changeColor()">Click Me</button>
+  <p id="demo">Hello World!</p>
+
+  <script>
+    function changeColor() {
+      document.getElementById("demo").style.color = "blue";
+      document.getElementById("demo").innerHTML = "Color Changed!";
+    }
+  </script>
+</body>
+</html>

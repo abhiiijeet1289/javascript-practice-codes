@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Closure in Loop</title>
+</head>
+<body>
+  <h2>Closure in Loop</h2>
+  <button id="btn0">Button 0</button>
+  <button id="btn1">Button 1</button>
+  <button id="btn2">Button 2</button>
+  <p id="output"></p>
+
+  <script>
+    for (let i = 0; i < 3; i++) {
+      document.getElementById("btn" + i).onclick = function() {
+        document.getElementById("output").innerText = "You clicked button " + i;
+      };
+    }
+  </script>
+</body>
+</html>

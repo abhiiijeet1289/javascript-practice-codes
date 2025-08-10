@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arrays in JavaScript</title>
+</head>
+<body>
+  <h2>JavaScript Arrays</h2>
+
+  <script>
+    let fruits = ["Apple", "Banana", "Mango"];
+
+    // Original array
+    console.log("Original Array:", fruits);
+    document.writeln("<strong>Original Array:</strong> " + fruits.join(", ") + "<br><br>");
+
+    // Modify array
+    fruits.push("Orange");        // Add to end
+    fruits.unshift("Grapes");     // Add to beginning
+    fruits.pop();                 // Remove last
+    fruits.shift();               // Remove first
+
+    console.log("Modified Array:", fruits);
+    document.writeln("<strong>Modified Array:</strong> " + fruits.join(", ") + "<br><br>");
+
+    // Loop through array
+    fruits.forEach(function(fruit, index) {
+      let output = "Fruit " + (index + 1) + ": " + fruit;
+      console.log(output);
+      document.writeln(output + "<br>");
+    });
+  </script>
+</body>
+</html>

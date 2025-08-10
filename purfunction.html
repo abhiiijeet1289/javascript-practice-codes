@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Functional programming</title>
+</head>
+<body>
+  <h2>Functional Programming with map() and filter()</h2>
+
+  <script>
+    const arr = [1, 2, "3", "4", 5, 6, "7", 8, "9"];
+
+    // Pure function to convert to number
+    const toNumber = el => Number(el);
+
+    // Pure function to check even
+    const isEven = el => el % 2 === 0;
+
+    // Compose functions
+    const result = arr.map(toNumber).filter(isEven);
+
+    // Output in console
+    console.log(result);  // [2, 4, 6, 8]
+
+    // Output on browser
+    document.write("<h3>Even Numbers:</h3>");
+    document.write("<p>" + result.join(", ") + "</p>");
+  </script>
+</body>
+</html>

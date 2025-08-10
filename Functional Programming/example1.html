@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Functional Programming Example</h3>
+  <script>
+    const numbers = [1, 2, 3, 4, 5];
+
+    // Pure function: doesn't modify outside variables
+    const double = x => x * 2;
+
+    // Using map (higher-order function)
+    const doubledNumbers = numbers.map(double);
+
+    document.write("Original: " + numbers + "<br>");
+    document.write("Doubled: " + doubledNumbers);
+  </script>
+</body>
+</html>

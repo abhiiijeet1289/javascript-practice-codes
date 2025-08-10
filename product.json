@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Hammer",
+        "Description": "A claw hammer",
+        "Price": 1250,
+        "rating": {
+            "min": 2,
+            "max": 5
+        }
+    },
+    {
+        "name": "Video gamecontroller",
+        "Description": "A video game controller",
+        "Price": 5000,
+        "rating": {
+            "min": 3,
+            "max": 5
+        }
+    }
+]

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Promise Example</title>
+</head>
+<body>
+
+<h2>Click the Button to Load Data</h2>
+<button onclick="loadData()">Load Data</button>
+<p id="output"></p>
+
+<script>
+  function loadData() {
+    document.getElementById("output").textContent = "Loading...";
+
+    new Promise((resolve, reject) => {
+      setTimeout(() => {
+        resolve("Data loaded successfully!");
+        // Or use reject("Failed to load data!") to simulate an error
+      }, 3000);
+    })
+    .then((result) => {
+      document.getElementById("output").textContent = result;
+    })
+    .catch((error) => {
+      document.getElementById("output").textContent = error;
+    });
+  }
+</script>
+
+</body>
+</html>

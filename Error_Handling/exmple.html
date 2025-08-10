@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Error Handling Example</h3>
+  <script>
+    try {
+      let age = prompt("Enter your age:");
+      if (isNaN(age)) {
+        throw "Not a number!";
+      }
+      if (age < 0) {
+        throw "Age cannot be negative!";
+      }
+      document.write("Your age is " + age);
+    } catch (error) {
+      document.write("Error: " + error);
+    } finally {
+      console.log("Validation completed.");
+    }
+  </script>
+</body>
+</html>

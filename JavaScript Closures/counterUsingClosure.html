@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Closure Counter</title>
+</head>
+<body>
+  <h2>Closure Counter Example</h2>
+  <p>Count: <span id="counter">0</span></p>
+  <button onclick="increase()">Increase</button>
+
+  <script>
+    function createCounter() {
+      let count = 0;
+      return function() {
+        count++;
+        return count;
+      };
+    }
+
+    const increase = (function() {
+      const counter = createCounter();
+      return function() {
+        const newCount = counter();
+        document.getElementById("counter").innerText = newCount;
+      };
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Closure - Private Data</title>
+</head>
+<body>
+  <h2>Account Balance Checker</h2>
+  <p id="result"></p>
+  <button onclick="showBalance()">Show Balance</button>
+
+  <script>
+    function createAccount() {
+      let balance = 5000;  // private variable
+      return function() {
+        return "Your balance is ₹" + balance;
+      };
+    }
+
+    const showBalance = (function() {
+      const getBalance = createAccount();
+      return function() {
+        document.getElementById("result").innerText = getBalance();
+      };
+    })();
+  </script>
+</body>
+</html>

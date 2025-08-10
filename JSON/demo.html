@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JSON Example</title>
+</head>
+<body>
+  <h2>JSON in JavaScript</h2>
+  <div id="output"></div>
+
+  <script>
+    // JSON data (as string)
+    const jsonData = '{"name":"Abhijeet","age":25,"skills":["Python","JavaScript","SQL"],"isStudent":false}';
+
+    // Convert JSON string to JS object
+    const obj = JSON.parse(jsonData);
+
+    // Access and display values
+    let output = `
+      <p><strong>Name:</strong> ${obj.name}</p>
+      <p><strong>Age:</strong> ${obj.age}</p>
+      <p><strong>Skills:</strong> ${obj.skills.join(", ")}</p>
+      <p><strong>Is Student:</strong> ${obj.isStudent}</p>
+    `;
+
+    document.getElementById("output").innerHTML = output;
+  </script>
+</body>
+</html>
